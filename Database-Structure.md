@@ -105,6 +105,7 @@ CodexDB["units"]["data"]={
     },
     ["fac"]="AH", -- optional, "A", "H" or "AH"
     ["lvl"]="24-25", -- example: "25" or "24-26"
+    ["rnk"]="4",
   },
   ...
 }

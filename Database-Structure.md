@@ -7,19 +7,21 @@ ClassicCodex stores some information as binary values for some (unknown/historic
 
 ### Races
 
-| Race     | Value | Comment        |
-| ---------|:-----:|--------------- |
-| Human    | 1     |                |
-| Orc      | 2     |                |
-| Dwarf    | 4     |                |
-| Nightelf | 8     |                |
-| Undead   | 16    |                |
-| Tauren   | 32    |                |
-| Gnome    | 64    |                |
-| Troll    | 128   |                |
-| Alliance | 77    | =1+4+8+64      |
-| Horde    | 178   | =2+16+32+128   |
-| All      | 255   | =1+2+4+...+128 |
+| Race     | Value | Comment          |
+| ---------|:-----:|---------------   |
+| Human    | 1     |                  |
+| Orc      | 2     |                  |
+| Dwarf    | 4     |                  |
+| Nightelf | 8     |                  |
+| Undead   | 16    |                  |
+| Tauren   | 32    |                  |
+| Gnome    | 64    |                  |
+| Troll    | 128   |                  |
+| BloodElf | 512   |                  |
+| Draenei  | 1024  |                  |
+| Alliance | 1101  | =1+4+8+64+1024   |
+| Horde    | 690   | =2+16+32+128+512 |
+| All      | 1791  | =1+2+4+...+1024  |
 
 ### Classes
 
@@ -72,7 +74,7 @@ CodexDB["quests"]["data"]={
     ["lvl"] = questLevel,
     ["min"] = questMinLevel,
 
-    -- Cconditions for taking the quest
+    -- Conditions for taking the quest
     ["class"] = playerClassMask,
     ["race"] = playerRaceMask,
     ["skill"] = requiredSkillId or {["id"]=requiredSkillId, ["min"]=minSkillValue},
